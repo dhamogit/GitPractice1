@@ -1,0 +1,2 @@
+echo "first git file"
+echo "im learning git step by step"
